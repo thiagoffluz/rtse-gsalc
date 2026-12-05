@@ -1,0 +1,13 @@
+metodo,acuracia,dp,f1_macro,acc_50ppb,acc_100ppb,acc_200ppb
+linha de base: nível | LogReg,62.39,9.24,60.03,57.0,67.0,63.17
+linha de base: nível | RandomForest,69.39,9.49,67.89,56.17,72.83,79.17
+linha de base: inclinação | LogReg,55.11,12.3,52.98,55.33,59.83,50.17
+linha de base: inclinação | RandomForest,49.11,10.59,46.33,45.83,53.0,48.5
+linha de base: nível + inclinação | LogReg,66.17,9.45,64.25,64.0,74.33,60.17
+linha de base: nível + inclinação | RandomForest,69.11,9.25,67.43,64.17,75.0,68.17
+RTSE (proposto),95.89,4.84,95.72,89.17,98.5,100.0
+ROCKET (normalização padrão por série),82.89,8.49,81.87,64.83,89.0,94.83
+"ROCKET (z-score por sensor, mantém nível)",94.0,5.45,93.74,86.33,96.0,99.67
+ROCKET (mesma entrada do RTSE),88.44,6.73,87.95,78.33,87.83,99.17
+MiniROCKET (série bruta),94.44,5.41,94.27,87.83,97.33,98.17
+SVM-RBF (série achatada),85.78,7.46,85.2,75.33,84.67,97.33

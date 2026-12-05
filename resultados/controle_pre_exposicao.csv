@@ -1,0 +1,7 @@
+modelo,referencia,pseudo_exposicao,amostras,acuracia,dp
+RTSE,0-49 s,50-298 s,249,45.94,9.92
+RTSE,0-99 s,100-298 s,199,45.0,9.33
+RTSE,0-149 s,150-298 s,149,37.0,9.77
+só versão trend,0-149 s,150-298 s,149,29.28,9.44
+só versão mean,0-149 s,150-298 s,149,44.17,9.52
+RTSE,0-199 s,200-298 s,99,33.78,9.69

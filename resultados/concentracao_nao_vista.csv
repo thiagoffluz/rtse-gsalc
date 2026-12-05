@@ -1,0 +1,6 @@
+metodo,50ppb,100ppb,200ppb,media
+MiniROCKET (série bruta),76.7,96.7,76.7,83.3
+ROCKET (mesma entrada do RTSE),66.7,80.0,80.0,75.6
+ROCKET (normalização padrão por série),50.0,80.0,83.3,71.1
+"ROCKET (z-score por sensor, mantém nível)",73.3,100.0,60.0,77.8
+RTSE (proposto),83.3,90.0,100.0,91.1
